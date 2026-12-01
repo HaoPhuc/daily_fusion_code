@@ -24,7 +24,7 @@ He reads Tao Pang's *An Introduction to Computational Physics* alongside the NUM
 TIMEZONE: Europe/Amsterdam
 RUN_TIME: "07:55"            # exercise ready by 08:00
 WEEK_1_MONDAY: 2026-10-12    # week numbers count from here
-EXAM_MODE_UNTIL: 2026-11-08  # inclusive; short exercises until then (see section 7)
+EXAM_MODE_UNTIL: 2027-01-27  # inclusive; short exercises until then (see section 7). Extended on 1 Dec 2026 at Phuc's request: Q2 exams and resits, so keep it light
 ```
 
 ## 4. Weekly schedule
