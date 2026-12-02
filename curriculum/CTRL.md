@@ -14,7 +14,7 @@ Status: ✅ mastered · 🔁 not mastered yet · 🟡 posted, waiting for your s
 - ⬜ **CTRL-1.5** Structs for parameters and results
 
 ## 2. Dynamic systems
-- 🟡 **CTRL-2.1** First-order systems and the time constant *(done early: coil current, Simulink)*
+- 🔁 **CTRL-2.1** First-order systems and the time constant *(done early: coil current, Simulink)*
 - ⬜ **CTRL-2.2** Second-order systems: natural frequency and damping
 - ⬜ **CTRL-2.3** State-space form
 - ⬜ **CTRL-2.4** Simulating with `ode45` in a script
