@@ -10,3 +10,4 @@ One row per exercise. A topic is mastered once its exercise is `checked: Correct
 | 2026-10-19 | Mon | NUM | Python | NUM-1.1 | [How small is small? Machine epsilon](exercises/26-10-19_NUM-1.1_python/) | open | — | 1 |
 | 2026-10-20 | Tue | CTRL | MATLAB | CTRL-1.1 | [Gyro-radius: your first MATLAB functions](exercises/26-10-20_CTRL-1.1_matlab/) | open | — | 1 |
 | 2026-12-02 | Wed | FT | Fortran | FT-1.2 | [Kinds and integer division](exercises/26-12-02_FT-1.2_fortran/) | open | NUM-4.1 #1 | 1 |
+| 2026-12-03 | Thu | DSA | Python | DSA-1.1 | [Big-O: how run time grows with N](exercises/26-12-03_DSA-1.1_python/) | open | NUM-4.1 #2 | 1 |

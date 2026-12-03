@@ -9,7 +9,7 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;f
 </style>
 <rect width="880" height="436" rx="12" fill="var(--bg)" stroke="var(--line)"/>
 <text x="24" y="36" class="h">Progress</text>
-<text x="856" y="36" class="m" text-anchor="end">Week 8 · updated Wed 2 Dec 2026</text>
+<text x="856" y="36" class="m" text-anchor="end">Week 8 · updated Thu 3 Dec 2026</text>
 <rect x="24.0" y="54" width="199.0" height="76" rx="8" fill="var(--tile)"/>
 <text x="38.0" y="76" class="tl">Topics mastered</text>
 <text x="38.0" y="113" class="tv">0<tspan class="tu" dx="6">of 138</tspan></text>
@@ -18,7 +18,7 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;f
 <text x="249.0" y="113" class="tv">1<tspan class="tu" dx="6">day</tspan></text>
 <rect x="446.0" y="54" width="199.0" height="76" rx="8" fill="var(--tile)"/>
 <text x="460.0" y="76" class="tl">Waiting for you</text>
-<text x="460.0" y="113" class="tv">5<tspan class="tu" dx="6">exercises</tspan></text>
+<text x="460.0" y="113" class="tv">6<tspan class="tu" dx="6">exercises</tspan></text>
 <rect x="657.0" y="54" width="199.0" height="76" rx="8" fill="var(--tile)"/>
 <text x="671.0" y="76" class="tl">Recall pass rate</text>
 <text x="671.0" y="113" class="tv">–<tspan class="tu" dx="6">0 due now</tspan></text>
@@ -44,5 +44,6 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;f
 <text x="24" y="374" class="tr">Data structures and algorithms<tspan class="m" dx="8">DSA</tspan></text>
 <text x="856" y="374" class="cnt" text-anchor="end">0 / 24 mastered</text>
 <rect x="24" y="384" width="832" height="10" rx="4" fill="var(--c3t)"/>
-<text x="24" y="411" class="s">Next: DSA-1.1 Big-O and measuring it with timing experiments</text>
+<rect x="24.0" y="384" width="34.7" height="10" rx="4" fill="var(--c3b)"/>
+<text x="24" y="411" class="s">Next: DSA-1.2 Python lists vs NumPy arrays: memory layout and vectorisation</text>
 </svg>
