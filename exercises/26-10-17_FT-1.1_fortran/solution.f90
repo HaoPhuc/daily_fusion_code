@@ -16,14 +16,23 @@ program dt_energy
   real(dp), parameter :: MeV_J = 1.602176634e-13_dp   ! 1 MeV in J
 
   ! --- Task 2 and 3: declare your variables here --------------------------
-
+  real(dp) :: dm, Q        ! task 2
+  real(dp) :: n_per_kg, E_kg
 
   ! --- Executable statements ----------------------------------------------
   print *, 'D-T fusion energy'
 
   ! Task 2: mass defect dm (u) and Q (MeV)
+  dm = (m_D + m_T) - (m_He + m_n)
+  Q = dm * u_MeV
+  print *, 'dm (u) =', dm
+  print *, 'Q (MeV) =', Q
 
   ! Task 3: reactions per kg and energy per kg (J/kg)
+  n_per_kg = 1.0_dp/((m_D + m_T)*u_kg)
+  E_kg = n_per_kg * Q * MeV_J
+  print *, 'n_per_kg (reactions/kg) =', n_per_kg
+  print *, 'E_kg (J/kg) =', E_kg
 
 end program dt_energy
 
