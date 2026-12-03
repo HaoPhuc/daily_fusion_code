@@ -7,7 +7,7 @@ Implement the structure or algorithm yourself first, then compare with the built
 Status: ✅ mastered · 🔁 not mastered yet · 🟡 posted, waiting for your solution · ⬜ not started
 
 ## 1. Complexity
-- ⬜ **DSA-1.1** Big-O and measuring it with timing experiments
+- 🟡 **DSA-1.1** Big-O and measuring it with timing experiments
 - ⬜ **DSA-1.2** Python lists vs NumPy arrays: memory layout and vectorisation
 
 ## 2. Searching and sorting
