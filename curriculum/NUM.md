@@ -8,8 +8,8 @@ Status: ✅ mastered · 🔁 not mastered yet · 🟡 posted, waiting for your s
 
 ## 1. Numbers and error (foundations)
 - 🟡 **NUM-1.1** Floating-point numbers: representation, machine epsilon, overflow/underflow
-- ⬜ **NUM-1.2** Round-off vs truncation error; catastrophic cancellation
-- ⬜ **NUM-1.3** Order of accuracy and convergence tests on log–log plots
+- 🟡 **NUM-1.2** Round-off vs truncation error; catastrophic cancellation
+- 🟡 **NUM-1.3** Order of accuracy and convergence tests on log–log plots
 
 ## 2. Approximating a function (Pang ch. 2)
 - ⬜ **NUM-2.1** Polynomial interpolation (Lagrange form)

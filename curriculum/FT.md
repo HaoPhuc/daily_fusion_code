@@ -9,7 +9,7 @@ Status: ✅ mastered · 🔁 not mastered yet · 🟡 posted, waiting for your s
 ## 1. Fortran basics
 - 🟡 **FT-1.1** Program structure, `implicit none`, compiling and running
 - 🟡 **FT-1.2** Types and kinds (`real64`), integer-division pitfalls
-- ⬜ **FT-1.3** Control flow: `if`, `do`, `do while`, `exit`/`cycle`
+- 🟡 **FT-1.3** Control flow: `if`, `do`, `do while`, `exit`/`cycle`
 - ⬜ **FT-1.4** Formatted output and reading input
 
 ## 2. Arrays

@@ -31,12 +31,14 @@ EXAM_MODE_UNTIL: 2027-01-27  # inclusive; short exercises until then (see sectio
 | Day | Track | Language | Curriculum |
 |-----|-------|----------|------------|
 | Mon | NUM | Python | `curriculum/NUM.md` |
-| Tue | CTRL | MATLAB | `curriculum/CTRL.md` |
-| Wed | FT | Fortran | `curriculum/FT.md` |
+| Tue | no exercise (off since 5 Dec 2026, Phuc's request) | | |
+| Wed | no exercise (off since 5 Dec 2026, Phuc's request) | | |
 | Thu | DSA | Python | `curriculum/DSA.md` |
 | Fri | CTRL | Simulink (MATLAB script in exam mode) | `curriculum/CTRL.md` |
 | Sat | FT | Fortran (longer) | `curriculum/FT.md` |
 | Sun | NUM, or REVIEW on even weeks (see section 6) | Python (longer) | `curriculum/NUM.md` |
+
+Tue and Wed have no exercise. If the run happens on one of those days anyway, post nothing and say so in the email.
 
 ## 5. Choosing today's topic
 1. Take today's track from the schedule.

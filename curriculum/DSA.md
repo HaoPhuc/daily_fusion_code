@@ -8,7 +8,7 @@ Status: ✅ mastered · 🔁 not mastered yet · 🟡 posted, waiting for your s
 
 ## 1. Complexity
 - 🟡 **DSA-1.1** Big-O and measuring it with timing experiments
-- ⬜ **DSA-1.2** Python lists vs NumPy arrays: memory layout and vectorisation
+- 🟡 **DSA-1.2** Python lists vs NumPy arrays: memory layout and vectorisation
 
 ## 2. Searching and sorting
 - ⬜ **DSA-2.1** Linear and binary search
