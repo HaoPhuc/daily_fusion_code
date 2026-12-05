@@ -158,7 +158,7 @@ For each submitted folder:
 Never modify his solution files.
 
 ## 9. Writing the exercise
-Folder: `exercises/YY-MM-DD_<TOPIC-ID>_<lang>/`, e.g. `26-10-19_NUM-1.1_python`, `26-10-17_FT-1.1_fortran`, `26-10-16_CTRL-2.1_simulink`. `<lang>` is `python`, `matlab`, `fortran` or `simulink`. Retries add `-retry` after the topic ID (`26-10-18_NUM-4.1-retry_python`). Review exercises use `REVIEW` instead of the topic ID (`26-10-25_REVIEW_python`). The topic name goes inside the files (README title), not into the folder name. If a folder dated today already exists, don't post another one.
+Folder: `exercises/<n>_<TOPIC-ID>_<lang>/`, e.g. `4_NUM-1.1_python`, `3_FT-1.1_fortran`, `2_CTRL-2.1_simulink`. `<n>` is the exercise count, with no date: every new exercise takes the next whole number after the highest one in LOG.md. A retry of exercise `k` is numbered `k.1` (a second retry `k.2`, and so on) and adds `-retry` after the topic ID (`1.1_NUM-4.1-retry_python`); retries don't use up a whole number. Extra-practice exercises count as normal exercises. `<lang>` is `python`, `matlab`, `fortran` or `simulink`. Review exercises use `REVIEW` instead of the topic ID (`21_REVIEW_python`). The topic name goes inside the files (README title), not into the folder name. If LOG.md already has a row dated today, don't post another exercise.
 
 Phuc reads PDFs, not Markdown, so the exercise folder holds only:
 - the task `README.md` (GitHub shows it on the folder page);
